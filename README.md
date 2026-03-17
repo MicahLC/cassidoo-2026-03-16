@@ -1,2 +1,26 @@
-# cassidoo-2026-03-16
-A solution to the interview question posed in the "rendezvous with cassidoo" newsletter sent on March 16th, 2026.
+# Problem Statement
+
+You're given a 2D grid representing a city where each cell is either empty (`0`), a fire station (`1`), or a building (`2`). Fire stations can serve buildings based on horizontal + vertical moves only. Return a 2D grid where each cell shows the minimum distance to the nearest fire station.
+
+Examples:
+```
+> fireStationCoverage([
+  [2, 0, 1],
+  [0, 2, 0],
+  [1, 0, 2]
+])
+> [[2, 1, 0],  
+   [1, 2, 1],
+   [0, 1, 2]]
+
+> fireStationCoverage([
+  [1, 0, 0, 1],
+  [0, 0, 0, 0],
+  [0, 0, 0, 0],
+  [1, 0, 0, 1]
+])
+> [[0, 1, 2, 0],
+   [1, 2, 2, 1],
+   [1, 2, 2, 1],
+   [0, 1, 2, 0]]
+```

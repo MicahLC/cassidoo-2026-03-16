@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace cassidoo_2026_03_16
 {
-	public class FireStationDistance
+	public class FireStation
 	{
 		public static int[,] FireStationCoverage(int[,] fireMap)
 		{
