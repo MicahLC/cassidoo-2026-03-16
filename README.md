@@ -19,10 +19,10 @@ You're given a 2D grid representing a city where each cell is either empty (`0`)
   [0, 0, 0, 0],
   [1, 0, 0, 1]
 ])
-> [[0, 1, 2, 0],
+> [[0, 1, 1, 0],
    [1, 2, 2, 1],
    [1, 2, 2, 1],
-   [0, 1, 2, 0]]
+   [0, 1, 1, 0]]
 ```
 
 # Implementation
