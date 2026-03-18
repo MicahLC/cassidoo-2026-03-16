@@ -13,7 +13,7 @@ namespace cassidoo_2026_03_16
 			{
 				for (int j = 0; j < actual.GetLength(1); j++)
 				{
-					actual[i, j].Should().Be(expected[i, j]);
+					actual[i, j].Should().Be(expected[i, j], "didn't match at coords ({0}, {1})", [i, j]);
 				}
 			}
 		}
@@ -167,6 +167,20 @@ namespace cassidoo_2026_03_16
 					{ 0, 1, 2 },
 					{ 1, 2, -1 },
 					{ -1, -1, -1 }
+				});
+		}
+
+		[TestMethod]
+		public void Test3x3WithUShape()
+		{
+			VerifyCoverage(FireStation.FireStationCoverage(new int[,] {
+					{ 1, 0, 0 },
+					{ 2, 2, 0 },
+					{ 2, 0, 0 }
+				}), new int[,] {
+					{ 0, 1, 2 },
+					{ 1, 2, 3 },
+					{ 6, 5, 4 }
 				});
 		}
 
